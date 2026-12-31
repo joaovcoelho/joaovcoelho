@@ -1,6 +1,6 @@
 # Hi, I’m João V. Coelho 👋
 
-I wanted to fix a bug on the bus. Somehow I ended up building an IDE. 🚌
+I wanted to fix a bug while walking around the city. Somehow I ended up building an IDE. 🚌
 
 I’m a Senior Software Engineer with a background in industrial IoT, Python, Node-RED and MQTT. I build developer tools for the places we actually work.
 
